@@ -1,0 +1,6 @@
+.fundo{
+    background-color: var(--tela);
+}
+.cor{
+    color: var(--cor);
+}
